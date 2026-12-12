@@ -5,7 +5,7 @@
  */
 
 export { default as palettes } from './assets/palettes.js';
-export { default as parseSave } from './utils/parseave.js';
+export { default as parseSave } from './utils/parsesave.js';
 export { default as applyPalette } from './utils/applypalette.js';
 export { default as applyEffect } from './utils/applyeffect.js';
 export { default as applyRGB } from './utils/applyrgb.js';
